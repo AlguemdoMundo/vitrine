@@ -212,3 +212,9 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 .versoes button.ativa { background: #fff; color: var(--texto); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
 .rotulo-caixa { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--texto2); margin-bottom: 6px; }
 .post { border: 1px solid var(--borda); background: #fff; line-height: 1.5; }
+
+/* Postar manualmente */
+.status-pin.manual, .decisao.manual { background: var(--destaque); color: #fff; }
+.passos-manual { margin: 0; padding-left: 22px; display: grid; gap: 14px; }
+.passos-manual li { line-height: 1.4; }
+.texto-copia { margin: 6px 0 8px; padding: 10px 12px; border-radius: 10px; background: var(--fundo); font-size: 14px; white-space: pre-wrap; word-break: break-word; }
