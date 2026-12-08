@@ -287,3 +287,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 .cm-venda { padding: 8px 0; border-top: 1px solid var(--borda); display: grid; gap: 4px; }
 .cm-venda-topo { display: flex; justify-content: space-between; gap: 10px; }
 .cm-nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Excluir produto (link com problema) */
+.excluir-form { margin-top: 12px; text-align: center; }
+.btn-excluir { background: none; border: 0; color: var(--erro); font: inherit; font-size: 14px; font-weight: 600; padding: 8px; cursor: pointer; text-decoration: underline; }
