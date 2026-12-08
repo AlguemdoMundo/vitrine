@@ -291,3 +291,4 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 /* Excluir produto (link com problema) */
 .excluir-form { margin-top: 12px; text-align: center; }
 .btn-excluir { background: none; border: 0; color: var(--erro); font: inherit; font-size: 14px; font-weight: 600; padding: 8px; cursor: pointer; text-decoration: underline; }
+.pr-precos { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 4px 10px; }
