@@ -296,3 +296,6 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 /* Recusados: motivo e prazo */
 .prazo-recusado { margin: 6px 0 0; font-size: 13px; color: var(--texto2); display: grid; gap: 2px; }
 .prazo-recusado .quase { color: var(--erro); font-weight: 600; }
+
+/* Sandbox do Pinterest */
+.sandbox-aviso { border-left: 4px solid var(--verde, #1f7a5a); }
